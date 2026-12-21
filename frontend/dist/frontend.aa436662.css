@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  color: #222;
+  background: #f0f0f0;
+  font-family: -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
+}
+
+.login {
+  background: #fff;
+  border: 1px solid #ccc;
+  max-width: 320px;
+  margin: 80px auto;
+  padding: 24px;
+}
+
+.login h2 {
+  margin-bottom: 16px;
+  font-size: 18px;
+}
+
+.login input {
+  border: 1px solid #aaa;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+
+.login button {
+  cursor: pointer;
+  background: #e0e0e0;
+  border: 1px solid #555;
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.login button:hover {
+  background: #d0d0d0;
+}
+
+.error {
+  color: #c0392b;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.chat {
+  background: #fff;
+  border-left: 1px solid #ddd;
+  border-right: 1px solid #ddd;
+  flex-direction: column;
+  max-width: 600px;
+  height: 100vh;
+  margin: 0 auto;
+  display: flex;
+}
+
+.chat-header {
+  border-bottom: 1px solid #ddd;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+}
+
+.chat-header button {
+  cursor: pointer;
+  background: #eee;
+  border: 1px solid #999;
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+.messages {
+  flex: 1;
+  padding: 12px 16px;
+  overflow-y: auto;
+}
+
+.msg-system {
+  text-align: center;
+  color: #888;
+  margin: 8px 0;
+  font-size: 12px;
+  font-style: italic;
+}
+
+.msg {
+  font-size: 14px;
+  font-style: normal;
+  line-height: 1.4;
+}
+
+.msg-mine {
+  padding-left: 0;
+  padding-right: 60px;
+}
+
+.msg-other {
+  padding-left: 0;
+}
+
+.msg-user {
+  margin-right: 6px;
+  font-weight: 600;
+}
+
+.msg-text {
+  color: #333;
+}
+
+.msg-time {
+  float: right;
+  color: #aaa;
+  font-size: 11px;
+}
+
+.input-bar {
+  border-top: 1px solid #ddd;
+  gap: 8px;
+  padding: 10px 16px;
+  display: flex;
+}
+
+.input-bar input {
+  border: 1px solid #aaa;
+  flex: 1;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+
+.input-bar button {
+  cursor: pointer;
+  background: #e0e0e0;
+  border: 1px solid #555;
+  padding: 8px 14px;
+  font-size: 16px;
+}
+
+.input-bar button:hover {
+  background: #d0d0d0;
+}
+/*# sourceMappingURL=frontend.aa436662.css.map */
